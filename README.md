@@ -1,7 +1,15 @@
 # 🏦 Loan Approval Prediction App
 
 This project is a **modular machine learning application** that predicts whether a loan will be approved or rejected based on applicant and financial information. It uses a **Logistic Regression** model and includes both a **FastAPI backend** for inference and a **Streamlit frontend** for user interaction.
+---
 
+## 🖼 UI Screenshots
+
+### 📝 Loan Form & Prediction
+
+![Loan Form](images/inference.png)
+
+![Plot](images/plot.png)
 ---
 
 ## 🎯 Project Goals
@@ -46,7 +54,7 @@ This project is a **modular machine learning application** that predicts whether
 │   ├── eda.ipynb             # Data exploration
 │   └── preprocessing.ipynb   # Balancing + encoder saving
 │
-├── requirements.txt
+├── images                    # Screenshots of UI
 └── README.md
 ```
 
